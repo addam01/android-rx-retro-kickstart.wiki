@@ -2,7 +2,7 @@
 ## Overview
 In this tutorial, we'll run through on creating a REST end point with the models, REST API, Retrofit, and RxJava.
 
-If you haven't gone through the creating activity tutorial, here is the [link](https://git.myeg.com.my/demo/skeleton-android/wikis/creating-new-activities)
+If you haven't gone through the creating activity tutorial, here is the [link](https://github.com/addam01/android-rx-retro-kickstart/wiki/3.-New-Activity-Guide)
 
 ## The API end point
 
